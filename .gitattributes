@@ -1,0 +1,4 @@
+# Las migraciones SQL tienen que quedar con saltos de línea LF, byte por byte.
+# refinery guarda un checksum de cada migración aplicada: si git las convierte a CRLF,
+# el checksum cambia y la app se niega a abrir las bases de datos que ya existen.
+*.sql text eol=lf

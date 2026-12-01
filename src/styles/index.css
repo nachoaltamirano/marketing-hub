@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* Paleta y tipografías de la marca. Cada token genera utilidades de Tailwind:
+   --color-ink → bg-ink, text-ink, border-ink...  /  --font-ultrawide → font-ultrawide */
+@theme {
+  --color-ink: #272527;
+  --color-ink-muted: #545251;
+  --color-paper: #dbd9d9;
+  --color-accent: #dce252;
+
+  --color-status-pendiente: #f2c230;
+  --color-status-en-proceso: #6fb8e0;
+  --color-status-stand-by: #2b4570;
+  --color-status-completada: #4caf50;
+  --color-urgent: #e1483c;
+
+  --font-std: "NaN Metrify Std", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-ultrawide: "NaN Metrify Ultrawide", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Fuentes NaN Metrify (ver public/fonts/README.md). Si falta un archivo, cae al fallback. */
+@font-face {
+  font-family: "NaN Metrify Std";
+  src: url("/fonts/NaNMetrifyAStd-Reg.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NaN Metrify Narrow";
+  src: url("/fonts/NaNMetrifyANarrow-Reg.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NaN Metrify Ultrawide";
+  src: url("/fonts/NaNMetrifyAUltrawide-Reg.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NaN Metrify Ultrawide";
+  src: url("/fonts/NaNMetrifyAUltrawide-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NaN Metrify Ultrawide Black Italic";
+  src: url("/fonts/NaNMetrifyAUltrawide-BlckIt.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-std);
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
